@@ -1,0 +1,8 @@
+//environments
+.env
+.env.local
+.env.*.local
+
+//build
+__pycache__
+
